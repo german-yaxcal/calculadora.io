@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Probabilidades</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <h1> Calculadora de Probabilidades</h1>
+        <p>Selecciona una distribución estadística y calcula su probabilidad.</p>
+    </header>
+
+    <main>
+        <section class="contenedor">
+            <label for="distSelect">Elige una distribución:</label>
+            <select id="distSelect">
+                <option value="">-- Selecciona --</option>
+                <option value="binomial">Binomial</option>
+                <option value="poisson">Poisson</option>
+                <option value="exponencial">Exponencial</option>
+                <option value="normal">Normal</option>
+            </select>
+
+            <div id="info"></div>
+            <div id="formulario"></div>
+            <div id="resultado"></div>
+
+            <canvas id="grafico" width="400" height="200"></canvas>
+        </section>
+    </main>
+
+    <footer>
+    </footer>
+
+    <script src="desarrollo.js"></script> 
+</body>
+</html>
